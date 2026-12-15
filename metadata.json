@@ -1,0 +1,6 @@
+{
+  "name": "صوت",
+  "description": "تطبيق لتحويل النصوص العربية إلى صوت طبيعي بلهجات متعددة كالعراقية والسعودية والمصرية والشامية والفصحى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
